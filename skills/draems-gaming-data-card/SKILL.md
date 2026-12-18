@@ -5,13 +5,13 @@ license: Apache-2.0 for the adapted scanner. See NOTICE.txt for component terms.
 metadata:
   compatibility: Python 3.11 or later with the dependencies in scripts/requirements.txt. A browser can open the offline reader. Node.js 24 supports the optional industry tools.
   author: Draems
-  version: "2.2.1"
+  version: "2.2.2"
   homepage: https://draems.io
 ---
 
 # Draems Gaming Data Card
 
-<!-- Adapted by Draems from TGDC Data Card 1.6.0. -->
+<!-- Modified by Draems. See NOTICE.txt for origin and licence. -->
 
 Review session keys, build identifiers, activity, timing and outcomes separately. Replay file counts cannot establish how many sessions are complete. See the [edition guide](references/measurements.md) for the offline reader and specialist checks. For an inventory without reading file contents, use its metadata mode. The Python procedure below reads contents and requires approval for that scope. If only estimates are available, use the [offline reader](assets/index.html) without selecting files.
 
