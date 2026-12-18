@@ -4,7 +4,7 @@ Inventory events and replay files. Assess whether sessions can be followed from 
 
 ## Start the assessment
 
-**[Download the Draems questionnaire](https://github.com/Draems-technologies/draems-gaming-data-card/releases/download/draems-gaming-data-card-v2.2.0/Draems-assessment.html)**
+**[Download the Draems questionnaire](https://github.com/Draems-technologies/draems-gaming-data-card/releases/download/draems-gaming-data-card-v2.2.0/Draems-assessment-2.2.0.html)**
 
 Open the saved HTML in a desktop browser and choose **Gaming**. No GitHub account is needed. The questionnaire works offline. Scanner setup needs Python 3.12 and internet access.
 
